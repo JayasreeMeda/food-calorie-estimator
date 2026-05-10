@@ -1,0 +1,214 @@
+{
+  "class_map": {
+    "0": "apple_pie",
+    "1": "baby_back_ribs",
+    "2": "caesar_salad",
+    "3": "cheesecake",
+    "4": "chicken_curry",
+    "5": "chicken_wings",
+    "6": "chocolate_cake",
+    "7": "donuts",
+    "8": "eggs_benedict",
+    "9": "french_fries",
+    "10": "fried_rice",
+    "11": "hamburger",
+    "12": "hot_dog",
+    "13": "ice_cream",
+    "14": "lasagna",
+    "15": "nachos",
+    "16": "omelette",
+    "17": "pad_thai",
+    "18": "pancakes",
+    "19": "pizza",
+    "20": "ramen",
+    "21": "samosa",
+    "22": "sushi",
+    "23": "tacos",
+    "24": "waffles"
+  },
+  "calorie_map": {
+    "apple_pie": 320,
+    "cheesecake": 400,
+    "chocolate_cake": 440,
+    "donuts": 300,
+    "ice_cream": 270,
+    "pancakes": 340,
+    "waffles": 350,
+    "french_fries": 400,
+    "hamburger": 540,
+    "hot_dog": 290,
+    "nachos": 560,
+    "samosa": 260,
+    "tacos": 300,
+    "baby_back_ribs": 300,
+    "chicken_curry": 300,
+    "chicken_wings": 430,
+    "eggs_benedict": 500,
+    "fried_rice": 400,
+    "lasagna": 350,
+    "omelette": 300,
+    "pad_thai": 490,
+    "pizza": 285,
+    "ramen": 550,
+    "caesar_salad": 360,
+    "sushi": 350
+  },
+  "nutrition_map": {
+    "apple_pie": {
+      "protein": 3,
+      "fat": 14,
+      "carbs": 49
+    },
+    "cheesecake": {
+      "protein": 7,
+      "fat": 18,
+      "carbs": 36
+    },
+    "chocolate_cake": {
+      "protein": 5,
+      "fat": 20,
+      "carbs": 55
+    },
+    "donuts": {
+      "protein": 3,
+      "fat": 14,
+      "carbs": 35
+    },
+    "ice_cream": {
+      "protein": 3,
+      "fat": 14,
+      "carbs": 32
+    },
+    "pancakes": {
+      "protein": 6,
+      "fat": 9,
+      "carbs": 54
+    },
+    "waffles": {
+      "protein": 7,
+      "fat": 11,
+      "carbs": 53
+    },
+    "french_fries": {
+      "protein": 4,
+      "fat": 19,
+      "carbs": 53
+    },
+    "hamburger": {
+      "protein": 28,
+      "fat": 25,
+      "carbs": 42
+    },
+    "hot_dog": {
+      "protein": 10,
+      "fat": 16,
+      "carbs": 22
+    },
+    "nachos": {
+      "protein": 15,
+      "fat": 28,
+      "carbs": 58
+    },
+    "samosa": {
+      "protein": 5,
+      "fat": 12,
+      "carbs": 30
+    },
+    "tacos": {
+      "protein": 16,
+      "fat": 12,
+      "carbs": 30
+    },
+    "baby_back_ribs": {
+      "protein": 24,
+      "fat": 18,
+      "carbs": 4
+    },
+    "chicken_curry": {
+      "protein": 22,
+      "fat": 12,
+      "carbs": 20
+    },
+    "chicken_wings": {
+      "protein": 32,
+      "fat": 27,
+      "carbs": 3
+    },
+    "eggs_benedict": {
+      "protein": 25,
+      "fat": 30,
+      "carbs": 26
+    },
+    "fried_rice": {
+      "protein": 10,
+      "fat": 12,
+      "carbs": 58
+    },
+    "lasagna": {
+      "protein": 18,
+      "fat": 14,
+      "carbs": 32
+    },
+    "omelette": {
+      "protein": 16,
+      "fat": 21,
+      "carbs": 2
+    },
+    "pad_thai": {
+      "protein": 22,
+      "fat": 15,
+      "carbs": 60
+    },
+    "pizza": {
+      "protein": 12,
+      "fat": 10,
+      "carbs": 33
+    },
+    "ramen": {
+      "protein": 25,
+      "fat": 14,
+      "carbs": 66
+    },
+    "caesar_salad": {
+      "protein": 10,
+      "fat": 26,
+      "carbs": 16
+    },
+    "sushi": {
+      "protein": 15,
+      "fat": 4,
+      "carbs": 50
+    }
+  },
+  "img_size": 224,
+  "n_classes": 25,
+  "classes": [
+    "apple_pie",
+    "baby_back_ribs",
+    "caesar_salad",
+    "cheesecake",
+    "chicken_curry",
+    "chicken_wings",
+    "chocolate_cake",
+    "donuts",
+    "eggs_benedict",
+    "french_fries",
+    "fried_rice",
+    "hamburger",
+    "hot_dog",
+    "ice_cream",
+    "lasagna",
+    "nachos",
+    "omelette",
+    "pad_thai",
+    "pancakes",
+    "pizza",
+    "ramen",
+    "samosa",
+    "sushi",
+    "tacos",
+    "waffles"
+  ],
+  "test_top1_acc": 0.8614,
+  "test_top3_acc": 0.9574
+}
